@@ -6,7 +6,8 @@ PhasePoly is a compilation framework for $\{\text{CNOT}, R_z, X, H\}$ (covering 
 
 ## 🔥 News
 
-- [2025-06-28] PhasePoly v1.0.0 released.
+- [2026-07-01] PhasePoly[1] was presented at the International Symposium on Computer Architecture (ISCA) 2026.
+- [2026-06-28] PhasePoly v1.0.0 released.
 
 ## 🚀 Installation
 
@@ -167,4 +168,6 @@ jupyter notebook circuit_verification_demo.ipynb
 - Zihan Chen — zihan.chen.cs \[at] rutgers.edu
 - Henry Chen — hc867 \[at] rutgers.edu
 
-<!-- ## 📖 Citation -->
+## 📖 Citation
+
+> [1] Chen, Zihan, Henry Chen, Yuwei Jin, Enhyeok Jang, Mingkuan Xu, Vannessa Chan, Won Woo Ro, and Eddy Z. Zhang. "Leveraging Phase Polynomials for Quantum Circuit Optimization." In *2026 ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA)*, pp. 2111-2126. IEEE, 2026.
